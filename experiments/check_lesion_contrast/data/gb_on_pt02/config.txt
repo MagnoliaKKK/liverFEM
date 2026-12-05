@@ -1,0 +1,9 @@
+out <repo>/pilot/lesion/gb_on_pt02
+dir 0 -1 0
+settle 0
+ramp 100
+hold 2000
+accels 100
+iters 30
+anchors <repo>/pilot/indent/anchors_bottom.txt
+patch <repo>/pilot/lesion/patch_02.txt

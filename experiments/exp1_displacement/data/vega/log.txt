@@ -1,0 +1,3 @@
+accel=0.05 newton=40 median=9740.706 ms unstable=0 drift=0.197886
+accel=0.1 newton=40 median=10805.854 ms unstable=0 drift=0.383763
+accel=0.2 newton=40 median=23334.059 ms unstable=0 drift=0.697655

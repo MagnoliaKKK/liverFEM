@@ -1,0 +1,15 @@
+run,nu,max_dev_pct,mean_dev_pct,final_V_over_V0
+"GB-cFEM A: volume correction on, springs on (system)",0.28,3.813,3.151,1.038
+GB-cFEM B: springs off,0.28,4.061,3.35,1.04
+GB-cFEM C: volume correction off,0.28,7.598,6.224,1.075
+GB-cFEM D: both off (solver only),0.28,8.246,6.747,1.081
+2026-10-13 GB-cFEM (manuscript),0.28,3.813,3.151,1.038
+2026-10-13 VegaFEM (manuscript),0.28,3.378,2.54,1.026
+2026-10-13 XPBD (manuscript),0.28,8.643,5.283,0.95
+"GB-cFEM A: volume correction on, springs on (system)",0.49,2.094,1.738,1.021
+GB-cFEM B: springs off,0.49,2.32,1.919,1.023
+GB-cFEM C: volume correction off,0.49,4.095,3.364,1.04
+GB-cFEM D: both off (solver only),0.49,4.576,3.756,1.045
+2026-10-13 GB-cFEM (manuscript),0.49,2.094,1.738,1.021
+2026-10-13 VegaFEM (manuscript),0.49,1.826,1.256,0.985
+2026-10-13 XPBD (manuscript),0.49,7.954,4.82,1.036

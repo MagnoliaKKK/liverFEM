@@ -1,0 +1,20 @@
+\begin{tabular}{lccc}
+\hline
+Method & Setting & Mesh (tets) & FPS \\
+\hline
+GB-cFEM & 10 iter., 10 threads & 6,111 & 194.3 \\
+GB-cFEM & 10 iter., 10 threads & 7,790 & 154.4 \\
+GB-cFEM & 10 iter., 10 threads & 35,486 & 16.9 \\
+GB-cFEM & 10 iter., 10 threads & 61,988 & 5.1 \\
+GB-cFEM & 30 iter., 10 threads & 6,111 & 75.7 \\
+GB-cFEM & 30 iter., 10 threads & 7,790 & 68.4 \\
+GB-cFEM & 30 iter., 10 threads & 35,486 & 10.6 \\
+GB-cFEM & 30 iter., 10 threads & 61,988 & 3.9 \\
+XPBD (FEM-based) & 5 substeps & 20,061 & 141.9 \\
+XPBD (FEM-based) & 20 substeps & 20,061 & 40.9 \\
+XPBD (FEM-based) & 50 substeps & 20,061 & 17.3 \\
+VegaFEM & implicit BE & 6,858 & 13.10 \\
+VegaFEM & implicit BE & 18,245 & 5.53 \\
+VegaFEM & implicit BE & 62,897 & 1.15 \\
+\hline
+\end{tabular}

@@ -1,0 +1,9 @@
+out <repo>/pilot/indent/gb_a100_pt04
+dir 0 -1 0
+settle 0
+ramp 100
+hold 2000
+accels 100
+iters 30
+anchors <repo>/pilot/indent/anchors_bottom.txt
+patch <repo>/pilot/indent/patch_04.txt

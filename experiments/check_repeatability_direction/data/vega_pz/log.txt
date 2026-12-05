@@ -1,0 +1,1 @@
+accel=0.01 newton=40 median=5774.241 ms unstable=0 drift=0.185169

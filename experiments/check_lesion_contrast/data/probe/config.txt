@@ -1,0 +1,8 @@
+out <repo>/pilot/lesion/probe
+dir 0 -1 0
+settle 0
+ramp 1
+hold 2
+accels 0.0
+iters 1
+anchors <repo>/pilot/indent/anchors_bottom.txt

@@ -1,0 +1,8 @@
+out <repo>/exp1v2/gb_vctrue
+dir -0.569247615 0.161154329 -0.806217362
+settle 0
+ramp 100
+hold 3000
+accels 0.05 0.1 0.2
+iters 30 150
+anchors <repo>/out/exp1_unified/anchors.txt

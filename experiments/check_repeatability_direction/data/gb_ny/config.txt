@@ -1,0 +1,8 @@
+out <repo>/pilot/out/gb_ny
+dir 0 -1 0
+settle 0
+ramp 100
+hold 3000
+accels 0.1
+iters 30
+anchors <repo>/out/exp1_unified/anchors.txt

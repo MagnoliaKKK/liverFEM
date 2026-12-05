@@ -1,0 +1,18 @@
+=== Repeatability: 5 identical GB-cFEM runs (load_dir) ===
+runs=5  max displacement=0.4764
+max per-vertex deviation from mean = 3.93e-17 (0.000% of max disp)
+largest-displacement vertex: [0.47642 0.47642 0.47642 0.47642 0.47642]  CV=0.000%
+bitwise identical: True
+
+=== Directional response: GB-cFEM vs VegaFEM (static) ===
+dir    GB along  Vega along  GB rel Vega rel        s  s/mean shapeErr%  rawErr%   GBmax    Vmax
+px      0.09532     0.03546   0.707    0.661    0.422   1.045      17.5    140.6   0.274   0.121
+nx      0.06184     0.02777   0.458    0.518    0.481   1.192      19.8    111.2   0.195  0.0987
+py       0.1276     0.03314   0.946    0.618    0.285   0.706      10.2    255.1   0.321  0.0945
+ny      0.09834     0.02878   0.729    0.537    0.286   0.708       6.8    255.0   0.278  0.0816
+pz       0.2085     0.09481   1.545    1.767     0.46   1.140       9.3    120.1    0.46   0.217
+nz       0.2179      0.1019   1.615    1.899    0.488   1.209      11.1    107.2   0.461   0.229
+
+Directional compliance ratio, GB vs Vega: max deviation 53.1%, mean 22.5%
+Scale factor s across directions: min/max = 0.584  (1.0 = no artificial anisotropy)
+Lesion/tissue Young's modulus contrast in system: 30000/7000 = 4.29
